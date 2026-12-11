@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitemap - Bogorin</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .sitemap-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .sitemap-container h1 {
+            color: #2f6f4e;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .sitemap-container > p {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sitemap-list,
+        .sitemap-list ul {
+            list-style: none;
+            padding-left: 25px;
+        }
+
+        .sitemap-list {
+            padding-left: 0;
+        }
+
+        .sitemap-list li {
+            position: relative;
+            margin: 12px 0;
+        }
+
+        .sitemap-list ul {
+            margin-left: 12px;
+            border-left: 2px solid #cbdccf;
+        }
+
+        .sitemap-list ul li {
+            padding-left: 18px;
+        }
+
+        .sitemap-list ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 14px;
+            border-top: 2px solid #cbdccf;
+        }
+
+        .sitemap-list a {
+            color: #2f6f4e;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .sitemap-list a:hover {
+            color: #1d4932;
+            text-decoration: underline;
+        }
+
+        .sitemap-list > li > a {
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="wisata.html">Wisata</a>
+            <a href="kuliner.html">Kuliner</a>
+            <a href="cafe.html">Cafe & Nongkrong</a>
+            <a href="form.html">Form Rekomendasi</a>
+            <a href="sitemap.html">Sitemap</a>
+        </nav>
+    </header>
+
+    <main class="sitemap-container">
+
+        <h1>Sitemap BOGORIN</h1>
+        <p>Daftar halaman dan kategori yang tersedia di website BOGORIN.</p>
+
+        <ul class="sitemap-list">
+
+            <!-- HOME -->
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <!-- WISATA -->
+            <li>
+                <a href="wisata.html">Wisata</a>
+                <ul>
+                    <li>
+                        <a href="detail-wisata.html?kategori=Wisata%20Keluarga">
+                            Wisata Keluarga
+                        </a>
+                    </li>
+                    <li>
+                        <a href="detail-wisata.html?kategori=Wisata%20Tengah%20Kota">
+                            Wisata Tengah Kota
+                        </a>
+                    </li>
+                    <li>
+                        <a href="detail-wisata.html?kategori=Wisata%20Edukasi">
+                            Wisata Edukasi
+                        </a>
+                    </li>
+                    <li>
+                        <a href="detail-wisata.html?kategori=Taman%20Bermain%20dan%20Wahana">
+                            Taman Bermain dan Wahana
+                        </a>
+                    </li>
+                    <li>
+                        <a href="detail-wisata.html?kategori=Sejarah%20dan%20Budaya">
+                            Sejarah dan Budaya
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- KULINER -->
+            <li>
+                <a href="kuliner.html">Kuliner</a>
+                <ul>
+                    <li>
+                        <a href="detail-kuliner.html">Rekomendasi Kuliner</a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- CAFE & NONGKRONG -->
+            <li>
+                <a href="cafe.html">Cafe & Nongkrong</a>
+                <ul>
+                    <li>
+                        <a href="detail-cafe.html?kategori=Cafe%20Instagramable">
+                            Cafe Instagramable
+                        </a>
+                    </li>
+                    <li>
+                        <a href="detail-cafe.html?kategori=Cafe%20Outdoor">
+                            Cafe Outdoor
+                        </a>
+                    </li>
+                    <li>
+                        <a href="detail-cafe.html?kategori=Cafe%20buat%20Nugas">
+                            Cafe buat Nugas
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- FORM REKOMENDASI -->
+            <li>
+                <a href="form.html">Form Rekomendasi</a>
+            </li>
+
+            <!-- SITEMAP -->
+            <li>
+                <a href="sitemap.html">Sitemap</a>
+            </li>
+
+        </ul>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BOGORIN. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

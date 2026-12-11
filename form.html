@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Form Rekomendasi - Bogorin</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+
+        <header>
+            <h1>Form Rekomendasi</h1>
+            <p>
+                Punya tempat menarik di Bogor? Yuk, bagikan rekomendasimu!
+            </p>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="wisata.html">Wisata</a>
+                <a href="kuliner.html">Kuliner</a>
+                <a href="cafe.html">Cafe & Nongkrong</a>
+                <a href="form.html">Form Rekomendasi</a>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Bagikan Rekomendasimu</h2>
+                <p>
+                    Isi form di bawah ini untuk membagikan tempat
+                    favoritmu di Bogor.
+                </p>
+
+                <form id="formRekomendasi">
+
+                    <p>
+                        <label for="nama">Nama kamu:</label><br>
+                        <input type="text" id="nama" name="nama" required>
+                    </p>
+
+                    <p>
+                        <label for="tempat">Nama tempat:</label><br>
+                        <input type="text" id="tempat" name="tempat" required>
+                    </p>
+
+                    <p>
+                        <label for="kategori">Kategori tempat:</label><br>
+                        <select id="kategori" name="kategori" required>
+                            <option value="">Pilih kategori</option>
+                            <option value="Wisata">Wisata</option>
+                            <option value="Kuliner">Kuliner</option>
+                            <option value="Cafe & Nongkrong">Cafe & Nongkrong</option>
+                            <option value="Tempat Viral">Tempat Viral</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="lokasi">Lokasi tempat:</label><br>
+                        <input type="text" id="lokasi" name="lokasi" required>
+                    </p>
+
+                    <p>
+                        <label for="alasan">Kenapa kamu merekomendasikan tempat ini?</label><br>
+                        <textarea id="alasan" name="alasan" rows="4" required></textarea>
+                    </p>
+
+                    <p>
+                        <button type="submit">Kirim Rekomendasi</button>
+                    </p>
+
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <h2>BOGORIN</h2>
+            <p>Temuin spot seru di Bogor.</p>
+
+            <p>
+                Website informasi untuk membantu kamu menemukan
+                berbagai tempat menarik di Bogor.
+            </p>
+
+            <a href="sitemap.html">Sitemap</a>
+        </footer>
+
+        <script src="js/script.js"></script>
+
+    </body>
+</html>
