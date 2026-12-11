@@ -1,0 +1,1170 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #2f6f4e;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+main:has(.hero) {
+    max-width: none;
+    padding: 0;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #2f6f4e;
+    margin-top: 0;
+}
+
+section h3 {
+    margin-bottom: 5px;
+}
+
+section a {
+    color: #2f6f4e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
+
+
+/* HALAMAN WISATA */
+
+.halaman-wisata {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.halaman-wisata section {
+    margin-bottom: 0;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #e2e8e3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.halaman-wisata section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.13);
+}
+
+.halaman-wisata section img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.halaman-wisata section .isi-kategori {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.halaman-wisata section h2 {
+    color: #2f6f4e;
+    margin: 0 0 10px;
+    font-size: 21px;
+}
+
+.halaman-wisata section p {
+    color: #555;
+    line-height: 1.6;
+    margin: 0 0 18px;
+}
+
+.halaman-wisata .tombol-rekomendasi {
+    display: inline-block;
+    background-color: #2f6f4e;
+    color: white;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.halaman-wisata .tombol-rekomendasi:hover {
+    background-color: #24563c;
+}
+
+@media (max-width: 800px) {
+    .halaman-wisata {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .halaman-wisata {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+    }
+}
+
+
+
+/* HALAMAN KULINER */
+
+.halaman-kuliner {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.halaman-kuliner section {
+    margin-bottom: 0;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #e2e8e3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.halaman-kuliner section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.13);
+}
+
+.halaman-kuliner section img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.halaman-kuliner section .isi-kategori {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.halaman-kuliner section h2 {
+    color: #2f6f4e;
+    margin: 0 0 10px;
+    font-size: 21px;
+}
+
+.halaman-kuliner section p {
+    color: #555;
+    line-height: 1.6;
+    margin: 0 0 18px;
+}
+
+.halaman-kuliner .tombol-rekomendasi {
+    display: inline-block;
+    background-color: #2f6f4e;
+    color: white;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.halaman-kuliner .tombol-rekomendasi:hover {
+    background-color: #24563c;
+}
+
+/* TAMPILAN TABLET */
+@media (max-width: 800px) {
+    .halaman-kuliner {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* TAMPILAN HP */
+@media (max-width: 550px) {
+    .halaman-kuliner {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+    }
+}
+
+
+/* HALAMAN CAFE */
+
+.halaman-cafe {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.halaman-cafe section {
+    margin-bottom: 0;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #e2e8e3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.halaman-cafe section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.13);
+}
+
+.halaman-cafe section img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.halaman-cafe section .isi-kategori {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.halaman-cafe section h2 {
+    color: #2f6f4e;
+    margin: 0 0 10px;
+    font-size: 21px;
+}
+
+.halaman-cafe section p {
+    color: #555;
+    line-height: 1.6;
+    margin: 0 0 18px;
+}
+
+.halaman-cafe .tombol-rekomendasi {
+    display: inline-block;
+    background-color: #2f6f4e;
+    color: white;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.halaman-cafe .tombol-rekomendasi:hover {
+    background-color: #24563c;
+}
+
+/* TAMPILAN TABLET */
+@media (max-width: 800px) {
+    .halaman-cafe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* TAMPILAN HP */
+@media (max-width: 550px) {
+    .halaman-cafe {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+    }
+}
+
+/* HALAMAN VIRAL */
+
+.halaman-viral {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.halaman-viral section {
+    margin-bottom: 0;
+    transition: 0.3s;
+}
+
+.halaman-viral section:hover {
+    transform: translateY(-3px);
+}
+
+.halaman-viral section h2 {
+    color: #2f6f4e;
+    margin-top: 0;
+}
+
+.halaman-viral section h3 {
+    color: #555;
+    margin-top: 20px;
+}
+
+.halaman-viral section p {
+    line-height: 1.6;
+}
+
+/* FORM REKOMENDASI */
+
+#formRekomendasi label {
+    font-weight: bold;
+}
+
+#formRekomendasi input,
+#formRekomendasi select,
+#formRekomendasi textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+#formRekomendasi button {
+    background-color: #2f6f4e;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#formRekomendasi button:hover {
+    background-color: #24563c;
+}
+
+/* HERO HOME */
+
+.hero {
+    position: relative;
+    padding: 0;
+    height: 550px;
+    overflow: hidden;
+    border-radius: 0;
+    margin: 0;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 80%;
+    z-index: 1;
+}
+
+.hero-text p:first-child {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.hero-text h2 {
+    font-size: 45px;
+    margin: 15px 0;
+    color: white;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+
+.hero-text a {
+    display: inline-block;
+    background-color: #f2b84b;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.hero-text a:hover {
+    background-color: #d99d32;
+}
+
+/* GALERI HOME */
+
+.galeri {
+    text-align: center;
+}
+
+.galeri h2 {
+    color: #2f6f4e;
+    margin-bottom: 10px;
+}
+
+.gambar {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.gambar img {
+    width: 33.33%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gambar img:hover {
+    transform: scale(1.03);
+}
+
+/* TENTANG */
+
+.tentang {
+    text-align: center;
+}
+
+.tentang h2 {
+    color: #2f6f4e;
+}
+
+.tentang p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #2f6f4e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 0;
+}
+
+footer h2 {
+    margin-top: 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* TOMBOL KEMBALI WISATA */
+.tombol-kembali {
+    display: inline-block;
+    background-color: #2f6f4e;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 5px;
+    transition: background-color 0.3s;
+}
+
+.tombol-kembali:hover {
+    background-color: #24563c;
+    text-decoration: none;
+}
+
+
+/* REKOMENDASI WISATA */
+
+.halaman-detail {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.daftar-wisata {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    width: 100%;
+}
+
+.daftar-wisata .kartu-tempat {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #e2e8e3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.daftar-wisata .kartu-tempat:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.13);
+}
+
+.daftar-wisata .kartu-tempat img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.daftar-wisata .isi-tempat {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.daftar-wisata .isi-tempat h2 {
+    color: #2f6f4e;
+    margin: 0 0 10px;
+    font-size: 21px;
+}
+
+.daftar-wisata .isi-tempat p {
+    color: #555;
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+
+.daftar-wisata .tombol-kembali {
+    display: inline-block;
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* Tampilan tablet */
+@media (max-width: 800px) {
+    .daftar-wisata {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 550px) {
+    .daftar-wisata {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Header khusus halaman detail wisata */
+
+.header-detail {
+    padding: 35px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/gunung.jpeg") center/cover no-repeat;
+}
+
+.header-detail h1 {
+    font-size: 28px;
+    margin: 5px 0 8px;
+}
+
+.header-detail p {
+    margin: 5px 0;
+}
+
+/* HEADER HALAMAN WISATA */
+.header-wisata {
+    padding: 35px 20px;
+    margin: 0;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/Istana Bogor.jpg") center/cover no-repeat;
+}
+
+.header-wisata h1 {
+    font-size: 28px;
+    margin: 5px 0 8px;
+    color: white;
+}
+
+.header-wisata p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* BACKGROUND WISATA KELUARGA */
+.header-detail.header-keluarga {
+    padding: 35px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/wisatakeluarga.png") center/cover no-repeat;
+}
+
+/* BACKGROUND WISATA TENGAH KOTA */
+.header-detail.header-tengahkota {
+    padding: 35px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/wisata-tengah-kota.png") center/cover no-repeat;
+}
+
+/* BACKGROUND WISATA EDUKASI */
+.header-detail.header-edukasi {
+    padding: 35px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/wisata-edukasi.png") center/cover no-repeat;
+}
+
+/* BACKGROUND TAMAN BERMAIN DAN WAHANA */
+.header-detail.header-taman {
+    padding: 35px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/wahana.png") center/cover no-repeat;
+}
+
+/* BACKGROUND SEJARAH DAN BUDAYA */
+.header-detail.header-sejarah {
+    padding: 35px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/sejarah.png") center/cover no-repeat;
+}
+
+/* NAVBAR WISATA */
+.navbar-wisata {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 10px 20px;
+    margin: 0;
+    background-color: #2f6f4e;
+    box-shadow: none;
+}
+
+.navbar-wisata a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.navbar-wisata a:hover,
+.navbar-wisata a.aktif {
+    border-bottom-color: transparent;
+}
+
+@media (max-width: 600px) {
+    .navbar-wisata {
+        gap: 8px 18px;
+        padding: 10px 15px;
+    }
+
+    .navbar-wisata a {
+        font-size: 13px;
+    }
+}
+/* HEADER HALAMAN KULINER */
+
+.header-kuliner {
+    padding: 35px 20px;
+    margin: 0;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/kuliner bogor.jpg") center/cover no-repeat;
+}
+
+.header-kuliner h1 {
+    font-size: 28px;
+    margin: 5px 0 8px;
+    color: white;
+}
+
+.header-kuliner p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* NAVBAR KULINER */
+
+.navbar-kuliner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 10px 20px;
+    margin: 0;
+    background-color: #2f6f4e;
+}
+
+.navbar-kuliner a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.navbar-kuliner a:hover,
+.navbar-kuliner a.aktif {
+    border-bottom-color: transparent;
+}
+
+@media (max-width: 600px) {
+    .navbar-kuliner {
+        gap: 8px 18px;
+        padding: 10px 15px;
+    }
+
+    .navbar-kuliner a {
+        font-size: 13px;
+    }
+}
+/* HEADER HALAMAN CAFE */
+
+.header-cafe {
+    padding: 35px 20px;
+    margin: 0;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/cafebogor.jpg") center/cover no-repeat;
+}
+
+.header-cafe h1 {
+    font-size: 28px;
+    margin: 5px 0 8px;
+    color: white;
+}
+
+.header-cafe p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* NAVBAR CAFE */
+
+.navbar-cafe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 10px 20px;
+    margin: 0;
+    background-color: #2f6f4e;
+}
+
+.navbar-cafe a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.navbar-cafe a:hover,
+.navbar-cafe a.aktif {
+    border-bottom-color: transparent;
+}
+
+@media (max-width: 600px) {
+    .navbar-cafe {
+        gap: 8px 18px;
+        padding: 10px 15px;
+    }
+
+    .navbar-cafe a {
+        font-size: 13px;
+    }
+}
+
+/* HEADER HALAMAN VIRAL */
+.header-viral {
+    padding: 35px 20px;
+    margin: 0;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/viralbogor.jpg") center/cover no-repeat;
+}
+
+.header-viral h1 {
+    font-size: 28px;
+    margin: 5px 0 8px;
+    color: white;
+}
+
+.header-viral p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* NAVBAR HALAMAN VIRAL */
+.navbar-viral {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 10px 20px;
+    margin: 0;
+    background-color: #2f6f4e;
+}
+
+.navbar-viral a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 0;
+    border: none;
+}
+
+.navbar-viral a:hover,
+.navbar-viral a.aktif {
+    text-decoration: none;
+    border: none;
+}
+
+@media (max-width: 600px) {
+    .navbar-viral {
+        gap: 8px 18px;
+        padding: 10px 15px;
+    }
+
+    .navbar-viral a {
+        font-size: 13px;
+    }
+}
+
+/* GRID KHUSUS WISATA KELUARGA */
+@media (min-width: 801px) {
+    .daftar-wisata.grid-keluarga {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .daftar-wisata.grid-keluarga .kartu-tempat:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .daftar-wisata.grid-keluarga .kartu-tempat:nth-child(5) {
+        grid-column: 4 / span 2;
+    }
+}
+@media (min-width: 801px) {
+    .daftar-wisata.grid-keluarga {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .daftar-wisata.grid-keluarga .kartu-tempat {
+        grid-column: span 2;
+    }
+
+    .daftar-wisata.grid-keluarga .kartu-tempat:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .daftar-wisata.grid-keluarga .kartu-tempat:nth-child(5) {
+        grid-column: 4 / span 2;
+    }
+}
+/* GRID KHUSUS WISATA EDUKASI */
+@media (min-width: 801px) {
+    .daftar-wisata.grid-edukasi {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .daftar-wisata.grid-edukasi .kartu-tempat:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .daftar-wisata.grid-edukasi .kartu-tempat:nth-child(5) {
+        grid-column: 4 / span 2;
+    }
+}
+@media (min-width: 801px) {
+    .daftar-wisata.grid-edukasi {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .daftar-wisata.grid-edukasi .kartu-tempat {
+        grid-column: span 2;
+    }
+
+    .daftar-wisata.grid-edukasi .kartu-tempat:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .daftar-wisata.grid-edukasi .kartu-tempat:nth-child(5) {
+        grid-column: 4 / span 2;
+    }
+}
+
+/* Tampilan detail kuliner */
+.halaman-kuliner-detail .daftar-wisata {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.halaman-kuliner-detail .kartu-tempat {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #e2e8e3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.halaman-kuliner-detail .kartu-tempat img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.halaman-kuliner-detail .isi-kartu {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+}
+
+.halaman-kuliner-detail .isi-kartu h2 {
+    margin: 0 0 10px;
+    color: #2f6f4e;
+    font-size: 22px;
+}
+
+.halaman-kuliner-detail .isi-kartu p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+}
+
+.halaman-kuliner-detail .tombol-maps {
+    display: inline-block;
+    width: fit-content;
+    margin-top: auto;
+    padding: 10px 18px;
+    background-color: #2f6f4e;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.halaman-kuliner-detail .tombol-maps:hover {
+    background-color: #24583e;
+}
+/* Grid detail kuliner */
+.halaman-kuliner-detail .daftar-wisata {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Khusus kategori dengan 5 rekomendasi */
+.halaman-kuliner-detail .daftar-wisata.grid-lima {
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.halaman-kuliner-detail .daftar-wisata.grid-lima .kartu-tempat {
+    grid-column: span 2;
+}
+
+.halaman-kuliner-detail .daftar-wisata.grid-lima .kartu-tempat:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.halaman-kuliner-detail .daftar-wisata.grid-lima .kartu-tempat:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+
+/* TAMPILAN DETAIL CAFE */
+
+.halaman-cafe-detail .daftar-wisata {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.halaman-cafe-detail .kartu-tempat {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #e2e8e3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.halaman-cafe-detail .kartu-tempat img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.halaman-cafe-detail .isi-kartu {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+}
+
+.halaman-cafe-detail .isi-kartu h2 {
+    margin: 0 0 10px;
+    color: #2f6f4e;
+    font-size: 22px;
+}
+
+.halaman-cafe-detail .isi-kartu p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+}
+
+.halaman-cafe-detail .tombol-maps {
+    display: inline-block;
+    width: fit-content;
+    margin-top: auto;
+    padding: 10px 18px;
+    background-color: #2f6f4e;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.halaman-cafe-detail .tombol-maps:hover {
+    background-color: #24583e;
+}
+
+/* Tampilan Tablet */
+@media (max-width: 800px) {
+    .halaman-cafe-detail .daftar-wisata {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 550px) {
+    .halaman-cafe-detail .daftar-wisata {
+        grid-template-columns: 1fr;
+    }
+}
+
